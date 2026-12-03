@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "temperature": 1.0,
+    "start_seed": 0,
+    "num_tasks": 20,
+    "rollouts_per_task": 3,
+    "timestamp_utc": "2026-12-03T05:27:11.392348+00:00"
+  },
+  "funnel": {
+    "num_tasks": 20,
+    "total_rollouts": 60,
+    "v1_pass_rollouts": 44,
+    "v2_pass_rollouts": 44,
+    "v2_pass_rate": 0.7333,
+    "v2_pass_after_dedupe": 36,
+    "v2_fail_rollouts": 16,
+    "dpo_pairs": 6
+  },
+  "task_signal_breakdown": {
+    "tasks_with_at_least_1_pass_SFT": 18,
+    "tasks_with_both_pass_and_fail_DPO_RL": 6,
+    "tasks_all_pass": 12,
+    "tasks_all_fail": 2
+  },
+  "fail_reason_counts": {
+    "missing_sql_block": 9,
+    "sql_operational_error": 5,
+    "wrong_result_primary": 2
+  },
+  "per_template_pass_rate": {
+    "city_gold_revenue_share": {
+      "pass": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "consecutive_month_streak": {
+      "pass": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "dominant_category_customers": {
+      "pass": 3,
+      "total": 6,
+      "rate": 0.5
+    },
+    "inter_order_gap_above_avg": {
+      "pass": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "market_basket_pairs": {
+      "pass": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "monthly_repeat_revenue_pct": {
+      "pass": 0,
+      "total": 6,
+      "rate": 0.0
+    },
+    "pareto_cumulative_revenue": {
+      "pass": 3,
+      "total": 6,
+      "rate": 0.5
+    },
+    "rolling_30d_revenue": {
+      "pass": 6,
+      "total": 6,
+      "rate": 1.0
+    },
+    "second_highest_per_category": {
+      "pass": 2,
+      "total": 6,
+      "rate": 0.3333
+    },
+    "weighted_price_drift_profit": {
+      "pass": 6,
+      "total": 6,
+      "rate": 1.0
+    }
+  }
+}
